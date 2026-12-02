@@ -154,7 +154,7 @@
             margin-bottom: 6px;
         }
         .scores-item label {
-            font-size: 1.2rem;
+            font-size: 0.75rem;
             color: #636e72;
             margin-bottom: 2px;
             display: block;
@@ -164,7 +164,7 @@
             width: 100%;
             padding: 4px;
             text-align: center;
-            font-size: 1.2rem;
+            font-size: 0.85rem;
             border: 1px solid #dfe6e9;
             border-radius: 4px;
             box-sizing: border-box;
@@ -173,7 +173,7 @@
             width: 100%;
             height: 65px;
             padding: 6px;
-            font-size: 1.2rem;
+            font-size: 0.9rem;
             font-family: inherit;
             border: 1px solid #dfe6e9;
             border-radius: 6px;
@@ -213,38 +213,25 @@
         #pdf-target {
             display: flex;
             flex-direction: column;
-            align-items: stretch;
-            gap: 0;
-            margin: 0;
+            align-items: center;
+            gap: 0px;
+            margin: 0 auto;
             padding: 0;
-
-            width: 210mm;
-            min-width: 210mm;
-            max-width: 210mm;
-
             box-sizing: border-box;
         }
 
         /* 🌟 強制固定 A4 實體尺寸與內部定位 */
         .page-sheet {
             width: 210mm;
-            min-width: 210mm;
-            max-width: 210mm;
-    
-            height: 297mm;
-            min-height: 297mm;
-            max-height: 297mm;
-
+            height: 296.95mm;
             background-color: white;
             box-sizing: border-box;
             position: relative;
             overflow: hidden;
             margin: 0;
             padding: 0;
-
-            flex: 0 0 297mm;
-            break-inside: avoid;
-            page-break-inside: avoid;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+            flex-shrink: 0;
         }
 
         /* 背景圖片設定 */
@@ -415,7 +402,7 @@
             left: 10mm;
             right: 10mm;
             bottom: 10mm;
-            height: calc(297mm - 20mm);
+            height: calc(296.95mm - 20mm);
             display: grid;
             grid-template-rows: repeat(4, 1fr);
             gap: 8px;
@@ -615,18 +602,18 @@
     };
 
     const monthsData = [
-        { name: "一月壬寅月 (2/6 - 3/7)", work: 5, wealth: 5, love: 5, health: 5, text: "受壬天干影響" },
-        { name: "二月癸卯月 (3/8 - 4/6)", work: 4, wealth: 4, love: 5, health: 4, text: "受癸天干影響" },
-        { name: "三月甲辰月 (4/7 - 5/5)", work: 4, wealth: 5, love: 4, health: 5, text: "受甲天干影響" },
-        { name: "四月乙巳月 (5/6 - 6/4)", work: 5, wealth: 4, love: 4, health: 4, text: "受乙天干影響" },
-        { name: "五月丙午月 (6/5 - 7/3)", work: 5, wealth: 5, love: 5, health: 5, text: "受丙天干影響" },
-        { name: "六月丁未月 (7/4 - 8/1)", work: 4, wealth: 4, love: 4, health: 4, text: "受丁天干影響" },
-        { name: "七月戊申月 (8/2 - 8/31)", work: 5, wealth: 5, love: 5, health: 5, text: "受戊天干影響" },
-        { name: "八月己酉月 (9/1 - 9/29)", work: 4, wealth: 5, love: 4, health: 4, text: "受己天干影響" },
-        { name: "九月庚戌月 (9/30 - 10/28)", work: 5, wealth: 4, love: 5, health: 5, text: "受庚天干影響" },
-        { name: "十月辛亥月 (10/29 - 11/27)", work: 4, wealth: 4, love: 4, health: 4, text: "受辛天干影響" },
-        { name: "十一月壬子月 (11/28 - 12/27)", work: 5, wealth: 5, love: 5, health: 5, text: "受壬天干影響" },
-        { name: "十二月癸丑月 (12/28 - 1/25)", work: 4, wealth: 4, love: 5, health: 4, text: "受癸天干影響" }
+        { name: "一月 (2/6 - 3/7)", work: 5, wealth: 5, love: 5, health: 5, text: "一月運勢解析內容..." },
+        { name: "二月 (3/8 - 4/6)", work: 4, wealth: 4, love: 5, health: 4, text: "二月運勢解析內容..." },
+        { name: "三月 (4/7 - 5/5)", work: 4, wealth: 5, love: 4, health: 5, text: "三月運勢解析內容..." },
+        { name: "四月 (5/6 - 6/4)", work: 5, wealth: 4, love: 4, health: 4, text: "四月運勢解析內容..." },
+        { name: "五月 (6/5 - 7/3)", work: 5, wealth: 5, love: 5, health: 5, text: "五月運勢解析內容..." },
+        { name: "六月 (7/4 - 8/1)", work: 4, wealth: 4, love: 4, health: 4, text: "六月運勢解析內容..." },
+        { name: "七月 (8/2 - 8/31)", work: 5, wealth: 5, love: 5, health: 5, text: "七月運勢解析內容..." },
+        { name: "八月 (9/1 - 9/29)", work: 4, wealth: 5, love: 4, health: 4, text: "八月運勢解析內容..." },
+        { name: "九月 (9/30 - 10/28)", work: 5, wealth: 4, love: 5, health: 5, text: "九月運勢解析內容..." },
+        { name: "十月 (10/29 - 11/27)", work: 4, wealth: 4, love: 4, health: 4, text: "十月運勢解析內容..." },
+        { name: "十一月 (11/28 - 12/27)", work: 5, wealth: 5, love: 5, health: 5, text: "十一月運勢解析內容..." },
+        { name: "十二月 (12/28 - 1/25)", work: 4, wealth: 4, love: 5, health: 4, text: "十二月運勢解析內容..." }
     ];
 
     function initApp() {
@@ -718,47 +705,14 @@
 
     function exportPDF() {
         const element = document.getElementById('pdf-target');
-
         const opt = {
             margin: 0,
-    
-            filename:
-                document.getElementById('input-id').value +
-                '_2027丁未流年解析.pdf',
-
-            image: {
-                type: 'jpeg',
-                quality: 0.98
-            },
-
-            html2canvas: {
-                scale: 2,
-                useCORS: true,
-                logging: false,
-
-                width: element.scrollWidth,
-                windowWidth: element.scrollWidth,
-
-                backgroundColor: '#ffffff'
-            },
-
-            jsPDF: {
-                unit: 'mm',
-                format: 'a4',
-                orientation: 'portrait',
-                compress: true
-            },
-
-            pagebreak: {
-                mode: ['css', 'legacy'],
-                avoid: ['.page-sheet']
-            }    
+            filename: document.getElementById('input-id').value + '_2027丁未流年解析.pdf',
+            image: { type: 'jpeg', quality: 0.98 },
+            html2canvas: { scale: 2, useCORS: true, logging: false },
+            jsPDF: { unit: 'mm', format: 'a4', orientation: 'portrait' }
         };
-
-        html2pdf()
-            .set(opt)
-            .from(element)
-            .save();
+        html2pdf().from(element).set(opt).save();
     }
 
     window.onload = initApp;
